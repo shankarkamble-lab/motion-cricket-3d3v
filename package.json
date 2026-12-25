@@ -1,0 +1,12 @@
+{
+  "name": "motion-cricket-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Motion Cricket 3D: the phone is the bat, the TV is the ground.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
